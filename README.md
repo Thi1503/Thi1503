@@ -40,6 +40,9 @@ Flutter Developer at **Koolsoft** with 1.5 years of experience building Flutter 
 
 **Flutter Developer** · **Koolsoft** · `11/2026 – present`
 
+- Developing Flutter **e-learning apps** focused on language learning and exam preparation (**HSK, TOEIC, IELTS**)
+- Working on apps such as [**TVET**](https://play.google.com/store/apps/details?id=com.vmphuong.tvet), an AI-integrated English learning platform for vocational students and teachers
+
 **Flutter & Android Developer** · **Independent (personal projects)** · `06/2026 – present`
 
 - Built **TLD Tracker** (Flutter) end-to-end, from architecture to CI/CD and store release — live on Google Play, iOS in App Store review
