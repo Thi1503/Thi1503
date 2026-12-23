@@ -27,7 +27,7 @@
 
 ### 🎯 About Me
 
-Nearly 1.5 years of experience building Flutter applications, directly developing and maintaining products used by **thousands of real users** in the e-invoicing and social insurance sectors. Alongside Flutter, I build **native Android** apps (Kotlin, Jetpack Compose, Hilt, Room, Coroutines/Flow) and integrate **on-device ML and generative AI** (ML Kit, Gemini) — see [On Tap TLD](https://github.com/Thi1503/on-tap-tld) — and automate delivery with **CI/CD** (GitHub Actions, Fastlane, Firebase App Distribution).
+Flutter Developer at **Koolsoft** with 1.5 years of experience building Flutter applications, directly developing and maintaining products used by **thousands of real users** in the e-invoicing and social insurance sectors. Alongside Flutter, I build **native Android** apps (Kotlin, Jetpack Compose, Hilt, Room, Coroutines/Flow) and integrate **on-device ML and generative AI** (ML Kit, Gemini) — see [On Tap TLD](https://github.com/Thi1503/on-tap-tld) — and automate delivery with **CI/CD** (GitHub Actions, Fastlane, Firebase App Distribution).
 
 🎓 Graduated with a **Very Good** degree in Mathematics and Informatics (MI1) from **Hanoi University of Science and Technology (HUST)**, 09/2021 – 03/2026 (GPA 3.23/4.0)
 🚀 Goal: to become a **Middle Mobile Developer** within 1–2 years, taking on more complex projects and getting more involved in application architecture design.
@@ -38,6 +38,8 @@ Nearly 1.5 years of experience building Flutter applications, directly developin
 
 ### 💼 Work Experience
 
+**Flutter Developer** · **Koolsoft** · `11/2026 – present`
+
 **Flutter & Android Developer** · **Independent (personal projects)** · `06/2026 – present`
 
 - Built **TLD Tracker** (Flutter) end-to-end, from architecture to CI/CD and store release — live on Google Play, iOS in App Store review
@@ -47,7 +49,8 @@ Nearly 1.5 years of experience building Flutter applications, directly developin
 
 - Engineered and maintained production-grade Flutter applications across the e-invoice and social insurance domains, spanning 3 major projects (**EasyInvoice**, **iCare BHXH**, **vBHXH**)
 - Applied **Clean Architecture** and **GetX** state management to improve codebase scalability, maintainability, and long-term development velocity
-- Authored **unit tests** for core business logic, strengthening reliability and reducing production defects
+- Translated **Figma** designs into reusable Flutter widgets and integrated REST APIs with Dio across multiple business modules
+- Authored **unit tests** covering **~80% of core business logic**, strengthening reliability and reducing regression risks
 - Partnered with **Backend, BA, and QA teams** within an **Agile** workflow to deliver features on schedule
 
 ---
@@ -86,6 +89,7 @@ Nearly 1.5 years of experience building Flutter applications, directly developin
 <br>
 <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BLoC%2FCubit-01579B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Riverpod-00B0FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Clean%20Architecture-0A9396?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MVVM-6A4C93?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MVC-BB4430?style=for-the-badge"/>
@@ -124,6 +128,7 @@ Nearly 1.5 years of experience building Flutter applications, directly developin
 <br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
@@ -185,7 +190,9 @@ Offline-first personal expense tracker with a **custom-built** two-way Local ⇄
 E-invoicing app compliant with Vietnamese Circulars 32 & 78, serving **20,000+ daily active users**.
 
 - Built invoice management, declaration, and receipt modules
-- Implemented tax-code verification and invoice-range conversion features
+- Implemented tax-code verification
+- Built in-place invoice-series switching on the create/detail screens of each document type (e-invoice, delivery note, receipt), so users no longer return to the shared list to change series
+- Built a self-service **year-end template rollover** (e.g. 1C25 → 1C26), cutting support on-call load after New Year
 - Managed release builds and versioning for Android/iOS, streamlining the build-to-distribution workflow
 - Optimized API integration and app stability using GetX and Dio
 
@@ -201,7 +208,7 @@ Mobile app for electronic social insurance declaration & lookup.
 
 - Built core declaration workflows (forms 600, 607, and others) and the C12 lookup feature
 - Developed employee management modules (departments, profiles, employee lists)
-- Refactored the codebase to Clean Architecture and added unit tests
+- Refactored the codebase to Clean Architecture and unit-tested all core business logic (**~80% coverage** of the logic layer), making new features faster to add
 
 <code>Flutter</code> <code>GetX</code> <code>Clean Architecture</code> <code>Mockito</code>
 
@@ -213,11 +220,11 @@ Mobile app for electronic social insurance declaration & lookup.
 
 Outsourced electronic social insurance system for Viettel: profile management, transaction history & payment notifications, remote digital signing via MySign.
 
-- Fixed bugs and developed minor features across the application
-- Took part in code review and refactoring toward cleaner code
-- Wrote unit tests to improve application quality and stability
+- Fixed production bugs, shipped minor features, and took part in code review
+- Refactored the codebase to **Clean Architecture** with clear module boundaries, so later features were added faster and with less risk
+- Wrote unit tests for all core business logic (**~80% coverage** of the logic layer), catching regressions before release
 
-<code>Flutter</code> <code>GetX</code> <code>Dio</code> <code>Mockito</code>
+<code>Flutter</code> <code>GetX</code> <code>Dio</code> <code>Clean Architecture</code> <code>Mockito</code>
 
 <a href="https://play.google.com/store/apps/details?id=com.viettel.ttcntt.vbhxh&hl=vi"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=google-play&logoColor=white"/></a>
 <a href="https://apps.apple.com/vn/app/vbhxh/id6747025308?l=vi"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=app-store&logoColor=white"/></a>
